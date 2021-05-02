@@ -16,3 +16,4 @@ Old Sites:
 * [Rick Morneau's Far Horizon Site archived by archive.org](https://web.archive.org/web/20020624010524/http://home.hawaii.rr.com/a69/index.html)
 * [Far Horizons Wiki archived by archive.org](https://web.archive.org/web/20110912034713/http://www.cetnerowski.com/farhorizons/pmwiki/pmwiki.php/Main/RecentChanges?action=rss) (the sub-pages were not archived)
 * [FHUI Project Files](https://app.assembla.com/spaces/fhui/documents)
+* far-horizons-pbem on Google Groups. No longer exists?
