@@ -1,8 +1,6 @@
-Welcome to the Far-Horizons wiki!
+Welcome to the Far Horizons Wiki!
 
-Wiki To Do List:
-
-* coming soon...
+More information in coming soon. For the time being, here are some Far Horizons links...
 
 Far Horizons Links:
 
