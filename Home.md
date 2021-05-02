@@ -1,6 +1,6 @@
 Welcome to the Far Horizons Wiki!
 
-More information in coming soon. For the time being, here are some Far Horizons links...
+More information is coming soon. For the time being, here are some Far Horizons links...
 
 Far Horizons Links:
 
