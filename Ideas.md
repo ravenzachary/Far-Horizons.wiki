@@ -12,4 +12,4 @@ Ideas for possible changes to the game in the future:
 
 * No exploration ships. All ships seem to be able to explore. Create a new type of ship that is best suited for exploration.
 
-* Astronomy should play a role from the beginning. Allow astronomical research to improve radio and optical telescopes for scanning systems.
+* Astronomy should play a role from the beginning. Allow astronomical research to improve radio and optical telescopes for scanning systems, communicating with other empires, and locating other empires.
