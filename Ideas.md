@@ -1,3 +1,5 @@
+Ideas for possible changes to the game in the future:
+
 * No concept of adding a player after a game has started. Allow addition of new players by creating a new homeworld from one of the existing, uncolonized worlds.
 
 * No probes. Add cheaper, possibly disposable probes for planetary and galactic data collection.
