@@ -10,3 +10,4 @@ Far Horizons Links:
 * [Ramblurr's updated source code on GitHub](https://github.com/Ramblurr/Far-Horizons) (NOTE: my version of the source code was forked and updated from Ramblur)
 * [PlayByMail.net Forums postings on Far Horizons](https://playbymail.net/mybb/forumdisplay.php?fid=11)
 * [rec.games.pbm USENET postings on Far Horizons](https://groups.google.com/g/rec.games.pbm/search?q=%2B%22Far%20Horizons%22)
+* [Groups.io mailing list for Raven Zachary's test game](https://groups.io/g/farhorizons)
