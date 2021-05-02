@@ -12,3 +12,4 @@ Far Horizons Links:
 * [rec.games.pbm USENET postings on Far Horizons](https://groups.google.com/g/rec.games.pbm/search?q=%2B%22Far%20Horizons%22)
 * [Groups.io mailing list for Raven Zachary's test game](https://groups.io/g/farhorizons)
 * [FHUI Client App SourceForge page](https://sourceforge.net/projects/fhui/)
+* [FHUI Project Files](https://app.assembla.com/spaces/fhui/documents)
